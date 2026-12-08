@@ -1,0 +1,148 @@
+{
+  "info": {
+    "_postman_id": "bf45a094-1e2a-4d0d-b22d-7bb2061c379d",
+    "name": "TrabajosEmpleados",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "12945813",
+    "_collection_link": "https://go.postman.co/collection/12945813-bf45a094-1e2a-4d0d-b22d-7bb2061c379d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Trabajos",
+      "item": [
+        {
+          "name": "MostrarTrabajos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:9000/JobsWs/mostrar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "JobsWs",
+                "mostrar"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GuardarTrabajos",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "    {\r\n        \"idTrabajo\": 5,\r\n        \"nombreTrabajo\": \"DESAR3453ROLLADOR\",\r\n        \"salario\": 50500\r\n    }\r\n    ",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/JobsWs/guardar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "JobsWs",
+                "guardar"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Empleados",
+      "item": [
+        {
+          "name": "MostrarEmpleados",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:9000/EmployeesWs/mostrar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "EmployeesWs",
+                "mostrar"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GuardarEmpleado",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "    {\r\n        \"appEmpleado\": \"Tcecsua\",\r\n        \"fechaNacEmpleado\": \"2000-04-01T00:00:00.000-06:00\",\r\n        \"genero\": {\r\n            \"idGenero\": 3\r\n        },\r\n        \"idEmpleado\": 62,\r\n        \"nombreEmpleado\": \"Lo5srenzo\",\r\n        \"trabajo\": {\r\n            \"idTrabajo\": 3\r\n        }\r\n    }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/EmployeesWs/guardar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "EmployeesWs",
+                "guardar"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "BuscarEmpleadosXtrabajo",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "    {\r\n        \"trabajo\": {\r\n            \"nombreTrabajo\": \"CONTADOR\"\r\n        }\r\n    }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:9000/EmployeesWs/buscarXtrabajo",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "9000",
+              "path": [
+                "EmployeesWs",
+                "buscarXtrabajo"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
